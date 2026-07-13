@@ -1,0 +1,15 @@
+# Funzionalità implementate
+
+L'applicazione permette prima di tutto di **creare un personaggio**: dalla schermata iniziale si inserisce un nome e si sceglie una delle quattro classi disponibili (Bruto, Cecchino, Tecnico e Medico). Ogni classe parte con attributi base diversi, un proprio set di abilità e un'arma iniziale adatta al suo stile: il Bruto combatte in mischia, il Cecchino con le armi da fuoco, il Tecnico con le armi a energia e il Medico alterna attacco e cura. In alternativa alla creazione, dalla stessa schermata si può caricare un sopravvissuto salvato in precedenza.
+
+Il cuore del gioco è il **combattimento a turni** uno contro uno. L'ordine dei turni dipende dall'iniziativa, che deriva dall'Agilità: il combattente più agile agisce per primo. Nel proprio turno ogni combattente dispone di un certo numero di Punti Azione (anch'essi derivati dall'Agilità) e può usare più abilità finché i punti bastano, dopodiché termina il turno e passa la mano. Ogni abilità ha un costo in Punti Azione e un tipo di danno; il danno inflitto dipende dall'attributo di riferimento dell'abilità, dall'arma equipaggiata e da un tiro di dado, e viene ridotto dalla difesa del bersaglio in misura diversa a seconda del tipo (i colpi in mischia e balistici subiscono la difesa piena, energia e radiazioni ne ignorano metà, il veleno la ignora del tutto). La Fortuna determina la probabilità di mettere a segno un colpo critico. Il nemico non è passivo: le sue mosse sono decise da una strategia di intelligenza artificiale.
+
+Tutto quello che accade durante lo scontro (inizio del combattimento, inizio di un turno, uso di un'abilità, sconfitta di un combattente, fine dello scontro) viene comunicato dal motore sotto forma di **eventi**. L'interfaccia si limita ad ascoltarli e li mostra in un log testuale aggiornato in tempo reale.
+
+Sconfiggendo un nemico il sopravvissuto guadagna punti esperienza e, superate le soglie previste, **sale di livello**: gli attributi aumentano e con loro punti vita, danni e le altre statistiche. Dopo una vittoria i punti vita vengono ripristinati ed è possibile affrontare subito un nuovo nemico con lo stesso personaggio, incatenando i duelli.
+
+Infine, il sopravvissuto può essere **salvato e ricaricato**: vengono conservati nome, classe, esperienza (e quindi livello), punti vita ed equipaggiamento. In questo modo la progressione mantiene valore anche tra una sessione di gioco e l'altra.
+
+L'**interfaccia grafica**, realizzata con JavaFX, è composta da due schermate: quella iniziale per creare o caricare il personaggio e scegliere l'avversario, e quella di combattimento con le barre dei punti vita dei due contendenti, i Punti Azione rimanenti, il log degli eventi, i pulsanti delle abilità, la fine del turno, il salvataggio, il ritorno al menu e — dopo una vittoria — il proseguimento contro un nuovo nemico.
+
+Come previsto dalla specifica, non tutte le funzionalità immaginabili sono presenti in questa prima versione: l'architettura però è stata pensata perché le estensioni future si possano aggiungere senza modificare il codice esistente, come descritto nella pagina [[Estendibilità]].
