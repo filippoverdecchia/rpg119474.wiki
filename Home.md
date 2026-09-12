@@ -2,7 +2,7 @@
 
 Questo è il progetto che ho sviluppato per il corso di **Metodologie di Programmazione — Modellazione e Gestione della Conoscenza** (UNICAM, A.A. 2025/26).
 
-Wasteland è un gioco di ruolo scritto in Java e ambientato in un mondo post-apocalittico. Il giocatore crea un sopravvissuto scegliendo nome e classe, lo equipaggia e affronta i nemici della Zona in duelli a turni uno contro uno. Vincendo si guadagna esperienza, si sale di livello e si può proseguire contro nemici nuovi; il proprio personaggio può essere salvato su file e ripreso in una sessione successiva.
+Wasteland è un gioco di ruolo scritto in Java e ambientato in un mondo post-apocalittico. Il giocatore crea un sopravvissuto e lo guida lungo una campagna di otto tappe che si spingono sempre più a fondo nella Zona, affrontando in ognuna un avversario diverso in un duello a turni, fino allo scontro finale. Vincendo si guadagna esperienza, si sale di livello e si recupera il bottino lasciato dai nemici; perdendo si lasciano sul campo le scorte e si ritenta. La partita si salva e si riprende, così la campagna può essere affrontata in più sessioni di gioco.
 
 Tutte le classi appartengono al package `it.unicam.cs.mpgc.rpg119474`, come richiesto dalla consegna.
 
